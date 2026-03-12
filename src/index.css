@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* LEGASHOP Pastel Philippine Flag Palette */
+    --background: 210 33% 98.8%; /* Malinis White #FAFBFC */
+    --foreground: 220 30% 18%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 30% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 30% 18%;
+
+    /* Kalayaan Blue */
+    --primary: 194 86% 44%; /* #10A1CF */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 196 87% 21%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 220 20% 95%;
+    --muted-foreground: 220 10% 50%;
+
+    /* Tala Gold */
+    --accent: 47 91% 56%; /* #F5CA2B */
+    --accent-foreground: 220 30% 18%;
+
+    /* Tapang Red / Coral */
+    --destructive: 355 78% 54%; /* #E52E3E */
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 20% 91%;
+    --input: 220 20% 91%;
+    --ring: 194 86% 44%;
+
+    --radius: 0.75rem;
+
+    /* Custom LEGASHOP tokens */
+    --kalayaan: 194 86% 44%;
+    --kalayaan-dark: 196 87% 21%;
+    --tapang: 355 78% 54%;
+    --tapang-light: 355 78% 90%;
+    --tala: 47 91% 56%;
+    --tala-light: 47 91% 90%;
+    --malinis: 210 33% 98.8%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(194 86% 44%) 0%, hsl(196 87% 21%) 100%);
+    --gradient-warm: linear-gradient(135deg, hsl(355 78% 54%) 0%, hsl(47 91% 56%) 100%);
+    --gradient-sky: linear-gradient(180deg, hsl(194 60% 95%) 0%, hsl(210 33% 98.8%) 100%);
+
+    /* Shadows */
+    --shadow-card: 0 4px 20px -4px hsl(194 86% 44% / 0.12);
+    --shadow-card-hover: 0 8px 30px -4px hsl(194 86% 44% / 0.2);
+    --shadow-deal: 0 4px 16px -2px hsl(355 78% 54% / 0.2);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  .gradient-warm {
+    background: var(--gradient-warm);
+  }
+  .gradient-sky {
+    background: var(--gradient-sky);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-card-hover {
+    box-shadow: var(--shadow-card-hover);
+  }
+  .shadow-deal {
+    box-shadow: var(--shadow-deal);
+  }
+  .deal-badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-bold;
+    background: hsl(var(--tapang));
+    color: hsl(var(--destructive-foreground));
+  }
+  .gold-badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-bold;
+    background: hsl(var(--tala));
+    color: hsl(var(--foreground));
+  }
+}
+
+@layer utilities {
+  .text-kalayaan {
+    color: hsl(var(--kalayaan));
+  }
+  .text-tapang {
+    color: hsl(var(--tapang));
+  }
+  .text-tala {
+    color: hsl(var(--tala));
+  }
+  .bg-kalayaan {
+    background-color: hsl(var(--kalayaan));
+  }
+  .bg-tapang {
+    background-color: hsl(var(--tapang));
+  }
+  .bg-tala {
+    background-color: hsl(var(--tala));
+  }
+  .bg-tala-light {
+    background-color: hsl(var(--tala-light));
+  }
+  .bg-tapang-light {
+    background-color: hsl(var(--tapang-light));
+  }
+}
